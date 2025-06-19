@@ -1,4 +1,4 @@
-Rijnstad wet- en regelgeving
+Today wet- en regelgeving
 Wet en regelgeving
 Wees er doelbewust van dat de straf van de overtreede artikel verhoogd kan worden, het is volledig aan de Moderatie-lid wat hij een bijpassende straf vind NOTE: Zodra er fout is gehandteert meld dit aan hogerop zodat zij er iets mee kunnen doen
 
